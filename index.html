@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    </div>
+    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.css'
+        integrity='sha512-zylce7fP6h4usg536JBTRj2rt7q22Z0qicHSlgSK53Irtfkz37ate3KCQ59du+aXZV6R3yyL2X1LyGKBEUMZaw=='
+        crossorigin='anonymous' />
+
+</head>
+
+<body>
+    <div class="d-flex p-2">
+
+        <div class="col-8 container d-flex flex-column gap-3 overflow-auto" style="height: 100vh;">
+            <h1>Products</h1>
+
+            <div>
+                <button class="btn btn-dark" onclick="filterProducts('Apple')">Apple Products</button>
+                <button class="btn btn-dark" onclick="filterProducts('Samsung')">Samsung Products</button>
+                <button class="btn btn-dark" onclick="filterProducts('All')">All Products</button>
+            </div>
+
+            <div id="cardProduct" class="row g-3 ">
+
+                
+
+            </div>
+        </div>
+
+        <div class="col-4 container overflow-auto" style="height: 100vh;">
+
+            <h1>Your Cart</h1>
+
+            <div class="col-12 ">
+                <table class="table table-bordered table-dark">
+                    <thead class="align-middle">
+                        <tr>
+                            <th>#</th>
+                            <th>Name</th>
+                            <th>Price</th>
+                            <th>Qnty</th>
+                            <th>Total</th>
+                        </tr>
+                        
+                    </thead>
+
+                    <tbody></tbody>
+
+                    <tfoot>
+                        <tr>
+                            <td colspan="2">Total</td>
+                            <td colspan="3"><span id="totalSpan">1600</span> $</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+    <script src="./index.js"></script>
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.js'
+        integrity='sha512-GKxQGmCBqm3YHCZTdqD3Bvsz+AHRObqztq6xDo+68527RxgVw7wF1TR5ZSBvtWiz5qzpOzUGGvxJbT/6UzzSOQ=='
+        crossorigin='anonymous'></script>
+</body>
+
+</html>
